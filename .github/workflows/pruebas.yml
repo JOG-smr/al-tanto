@@ -1,0 +1,26 @@
+# Rama temporal para comprobar fuentes desde GitHub. Se borra al terminar.
+name: Pruebas de fuentes
+on:
+  push:
+    branches: [pruebas]
+permissions:
+  contents: write
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm run recoger
+        env:
+          DETALLES: '1'
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: node candidatas.mjs
+      - run: |
+          rm -rf resultado && mkdir resultado && cp _recogida/* resultado/ && mv candidatas.json resultado/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f resultado && git commit -qm 'Resultado' && git push
