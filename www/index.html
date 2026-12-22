@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Solo se ejecuta y se descarga lo que está en esta carpeta, más los datos de la copia publicada en GitHub. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://jog-smr.github.io; base-uri 'none'; form-action 'none'">
+  <title>Al tanto</title>
+  <meta name="description" content="Lo que ha pasado hoy, sin encender la tele: noticias explicadas, con su importancia, su fiabilidad y un enlace a la fuente.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Al tanto">
+  <meta property="og:title" content="Al tanto: lo que ha pasado hoy, sin encender la tele">
+  <meta property="og:description" content="Noticias explicadas, con su importancia, su fiabilidad y un enlace a la fuente. Se actualiza sola.">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="Al tanto: avisos urgentes" href="https://jog-smr.github.io/al-tanto/avisos.xml">
+  <link rel="alternate" type="application/rss+xml" title="Al tanto: informe de cada día" href="https://jog-smr.github.io/al-tanto/informes.xml">
+  <link rel="preload" href="fuentes/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="js/aspecto.js"></script>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="precios.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body class="recien-abierta">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <a class="marca" href="#/">
+      <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="4.05" height="20" fill="#ffd60a"/><rect x="4" width="4.05" height="20" fill="#17c9e8"/><rect x="8" width="4.05" height="20" fill="#25c25a"/><rect x="12" width="4.05" height="20" fill="#c71fa8"/><rect x="16" width="4.05" height="20" fill="#dc1f1a"/><rect x="20" width="4.05" height="20" fill="#1d3fe0"/><rect x="24" width="4" height="20" fill="#0c2350"/></svg>
+      Al tanto
+    </a>
+    <nav id="secciones" aria-label="Secciones">
+      <a href="#/">Informe</a>
+      <a href="#/directo">En directo</a>
+      <a href="#/precios">Precios</a>
+      <a href="#/como-funciona">Cómo funciona</a>
+    </nav>
+    <div class="acciones">
+      <button class="boton" id="abrir-buscador" type="button" aria-haspopup="dialog" aria-keyshortcuts="/">Buscar</button>
+      <button class="boton boton-icono" id="cambiar-tema" type="button" aria-label="Cambiar de tema">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section id="avisos" aria-label="Avisos urgentes" aria-live="polite"></section>
+
+  <main id="contenido" tabindex="-1">
+    <div class="senal">
+      <div class="carta carta-igual" aria-hidden="true"><i class="ofertas"></i><i class="ia"></i><i class="repos"></i><i class="informatica"></i><i class="geopolitica"></i><i class="leyes"></i><i class="economia"></i><i class="precios"></i><i class="sucesos"></i><i class="otros"></i></div>
+      <noscript>
+        <p class="senal-texto">Al tanto necesita JavaScript para leer las noticias, y tu navegador lo tiene desactivado. Actívalo para esta página y vuelve a cargarla.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <div id="novedad" class="novedad" role="status"></div>
+  <nav id="pestanas" class="hojas" aria-label="Informes por día" hidden></nav>
+</body>
+</html>

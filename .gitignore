@@ -1,0 +1,5 @@
+_sitio/
+_recogida/
+node_modules/
+.DS_Store
+*.log

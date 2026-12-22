@@ -1,0 +1,26 @@
+{
+  "avisos": [
+    {
+      "id": "2026-12-22-1345",
+      "fecha": "2026-12-22T13:45:00+01:00",
+      "hasta": "2026-12-23T23:59:00+01:00",
+      "titulo": "Alimentos retirados por semillas tóxicas",
+      "texto": "AESAN amplía la alerta por semillas venenosas en la pimienta: patés de Mitjans, Casa Forner, Ametller Origen y Establiments Andreu, pimienta rosa y mezclas de varias marcas, y el pollo a las 5 pimientas de Carrefour.",
+      "que_hacer": "Compara el lote con la lista antes de comerlos. Si tienes vómitos, diarrea o dolor de barriga, ve al médico.",
+      "fiabilidad": "oficial",
+      "fuente": "AESAN",
+      "enlace": "https://www.aesan.gob.es/actualidad/actualidad-noticias/marcas-por-presencia-de-semillas-de-Abrus-precatorius"
+    },
+    {
+      "id": "2026-12-22-1235",
+      "fecha": "2026-12-22T12:35:00+01:00",
+      "hasta": "2026-12-22T15:00:00+01:00",
+      "titulo": "Aviso naranja por viento en la costa de Castellón",
+      "texto": "AEMET espera rachas de más de 90 km/h en la costa de Castellón entre las 11:00 y las 15:00.",
+      "que_hacer": "Evita paseos marítimos, espigones, árboles y obras.",
+      "fiabilidad": "oficial",
+      "fuente": "AEMET",
+      "enlace": "https://www.elperiodic.com/aemet-eleva-avisos-naranja-fuerte-vendaval-comunitat-valenciana-rachas-zonas-afectadas-duracion-episodio_1108528"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+/* Vista de precios y sus gráficas. Los colores, la letra y las medidas comunes vienen de estilos.css. */
+
+.precios{
+  /* El morado del tema. Sobre negro se aclara: si no, una línea de 2 px casi no se ve. */
+  --trazo:light-dark(var(--precios),color-mix(in oklab,var(--precios) 72%,#fff));
+  /* Las horas que ya han pasado. */
+  --trazo-suave:light-dark(color-mix(in oklab,var(--trazo) 50%,#fff),color-mix(in oklab,var(--trazo) 70%,#000));
+}
+@supports not (color:light-dark(#000,#fff)){
+  .precios{--trazo:var(--precios);--trazo-suave:#a790ce}
+}
+
+/* ---------- Portada: la luz ahora y sus barras ---------- */
+
+/* Dos columnas si caben; si no, una debajo de otra. */
+.precios-portada{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));align-items:start;gap:1.75rem 4rem;padding:1.75rem var(--margen) 2rem}
+.precios-ahora{container-type:inline-size}
+/* El precio ocupa su columna de lado a lado: cqi es el 1 % de ese ancho. */
+.precios h1{font-size:min(8.6rem,19.5cqi);font-variant-numeric:proportional-nums}
+.precios-consejo{max-width:52ch;margin-top:1.25rem;padding-left:.9rem;border-left:3px solid var(--tinta);text-wrap:pretty}
+.precios-consejo strong{font-weight:700;white-space:nowrap}
+
+.precios-luz-cabecera{display:flex;align-items:end;justify-content:space-between;gap:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--tinta)}
+.precios-luz-cabecera h2{margin:0;font-size:1.0625rem;font-weight:700}
+.precios-dias{display:flex;gap:.5rem}
+.precios-luz .nota{max-width:none}
+
+/* ---------- Gráficas ---------- */
+
+/* La lectura imita la barra de fórmulas: a la izquierda la celda y a la derecha lo que vale. */
+.grafica-lectura{display:flex;margin:.75rem 0 .5rem;border:1px solid var(--linea);font-size:.96875rem;line-height:1.3}
+.grafica-donde{min-width:11.25rem;padding:.35rem .7rem;border-right:1px solid var(--linea);background:var(--gris)}
+.grafica-valor{padding:.35rem .7rem;font-weight:700}
+
+.grafica-hoja{position:relative}
+.grafica-dibujo{display:block;max-width:100%}
+.grafica-mando{position:absolute;inset:0;cursor:crosshair;touch-action:pan-y}
+.grafica-mando:focus-visible{outline-offset:2px}
+.grafica-mando:focus-visible::after{content:'';position:absolute;right:-7px;bottom:-7px;width:9px;height:9px;border:1px solid var(--fondo);background:var(--seleccion)}
+
+.grafica-dibujo text{fill:var(--tinta-2);font-size:13px}
+.grafica-dibujo .grafica-nombre{fill:var(--tinta);font-weight:650}
+.grafica-rotulo line{stroke:var(--tinta-2)}
+.grafica-raya{stroke:var(--linea)}
+.grafica-base{stroke:var(--tinta)}
+.grafica-tramo{fill:var(--gris)}
+.grafica-barra{fill:var(--trazo)}
+.grafica-barra.es-pasada{fill:var(--trazo-suave)}
+.grafica-barra.es-elegida,.grafica-actual{fill:var(--tinta)}
+.grafica-dibujo .es-actual{fill:var(--fondo);font-weight:700}
+
+.grafica-linea{fill:none;stroke:var(--trazo);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.grafica-dato{fill:var(--trazo)}
+.grafica-punto{fill:var(--trazo);stroke:var(--fondo);stroke-width:2}
+/* La guía solo sale mientras alguien consulta la gráfica. */
+.grafica-guia{stroke:var(--tinta-2);visibility:hidden}
+.grafica-hoja:is(:hover,:focus-within) .grafica-guia{visibility:visible}
+
+.grafica-datos{margin-top:.6rem;font-size:.9375rem}
+.grafica-datos summary{width:max-content;max-width:100%;padding:.2rem 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.grafica-rollo{max-width:26rem;max-height:18rem;margin-top:.5rem;overflow:auto;border:1px solid var(--linea)}
+.grafica-rollo table{width:100%;border-collapse:separate;border-spacing:0}
+.grafica-rollo th,.grafica-rollo td{padding:.3rem .7rem;border-bottom:1px solid var(--linea);font-weight:400;text-align:left}
+.grafica-rollo tr>:last-child{text-align:right}
+.grafica-rollo thead th{position:sticky;top:0;background:var(--gris);font-weight:600}
+.grafica-rollo tbody tr:last-child>*{border-bottom:0}
+
+/* ---------- Tabla de precios ---------- */
+
+/* Se parece a .hoja, pero lleva otra tabla dentro y las reglas de .hoja la romperían. */
+.precios-tabla{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.precios-tabla>thead th{position:sticky;top:0;z-index:3;height:var(--cabecera);padding:0 .8rem;border:solid var(--linea);border-width:1px 1px 1px 0;background:var(--gris);font-size:.875rem;font-weight:600;line-height:1.2;text-align:left}
+.precios-tabla tr>:last-child{border-right-width:0}
+.precios-banda th{position:sticky;top:var(--cabecera);z-index:2;padding:.4rem .8rem .35rem;background:var(--precios);color:#fff;font-size:1.125rem;font-weight:700;font-stretch:112%;text-align:left;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.precios-banda span{margin-left:.45rem;font-weight:400;font-stretch:100%}
+
+.precio>*{padding:.8rem .8rem .9rem;border:solid var(--linea);border-width:0 1px 1px 0;font-size:.96875rem;font-weight:400;line-height:1.42;text-align:left;vertical-align:top}
+.precio{cursor:pointer;scroll-margin:4.9rem 0 4rem}
+.precio:hover{background:var(--gris)}
+.precio>.precio-n{padding-inline:0;border-left:var(--borde-tema) solid var(--precios);background:var(--gris);color:var(--tinta-2);font-size:.8125rem;text-align:center}
+.precios-tabla :is(.precio-valor,.precio-fecha,.precio-anterior,.precio-mes){text-align:right}
+.precio>.precio-valor{font-size:1.125rem;font-weight:700;white-space:nowrap}
+.precio>.precio-que{position:relative}
+.precio>.precio-vacio,.precio-nota{color:var(--tinta-2)}
+.precio-cambio{white-space:nowrap}
+.precio-nota{display:block;font-size:.875rem;line-height:1.4}
+.precio-que .precio-nota{margin-top:.2rem;padding-left:1.7rem}
+.minigrafica{display:block}
+.minigrafica .grafica-punto{stroke:none}
+
+.precio-nombre{position:relative;padding:0 0 0 1.7rem;border:0;background:none;color:inherit;font:inherit;font-size:1.125rem;font-weight:650;line-height:1.24;text-align:left;cursor:pointer}
+/* El cuadro con + y − que abre y cierra grupos de filas en una hoja de cálculo. */
+.precio-nombre::before{content:'+';content:'+' / '';position:absolute;left:0;top:.08em;width:1.1rem;height:1.1rem;border:1px solid currentColor;border-radius:2px;font-size:1rem;font-weight:500;line-height:1rem;text-align:center}
+.precio-nombre[aria-expanded=true]::before{content:'−';content:'−' / '';border-color:var(--tinta);background:var(--tinta);color:var(--fondo)}
+.precio-nombre:focus-visible{outline:none}
+.precio-que:has(>:focus-visible){outline:2px solid var(--seleccion);outline-offset:-2px}
+.precio-que:has(>:focus-visible)::after{content:'';position:absolute;right:-3px;bottom:-3px;z-index:1;width:9px;height:9px;border:1px solid var(--fondo);background:var(--seleccion)}
+.precio:has(>.precio-que>:focus-visible)>.precio-n{background:var(--seleccion);color:var(--fondo);font-weight:700}
+
+.precio-detalle>td{padding:1rem var(--margen) 1.4rem;border-bottom:1px solid var(--linea);border-left:var(--borde-tema) solid var(--precios)}
+
+.col-precio-n{width:3.35rem}
+.col-precio-valor{width:9.25rem}
+.col-precio-fecha{width:7rem}
+.col-precio-anterior,.col-precio-mes{width:10.5rem}
+.col-precio-evolucion{width:11rem}
+.col-precio-fuente{width:12rem}
+
+/* En pantallas medianas cada fila ocupa tres columnas; en el móvil, dos. */
+@media (max-width:1239.98px){
+  .precios-tabla,.precios-tabla>tbody,.precios-banda,.precios-banda th,.precio-detalle,.precio-detalle>td{display:block}
+  .precios-tabla>thead,.precio>.precio-n{display:none}
+  .precios-banda{position:sticky;top:0;z-index:2}
+  .precio{display:grid;grid-template:"que valor evolucion" auto "que fecha evolucion" auto "fuente anterior mes" 1fr / minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:0 1.5rem;padding:1rem var(--margen) 1.1rem;border-bottom:1px solid var(--linea);border-left:var(--borde-tema) solid var(--precios)}
+  .precio>*{padding:0;border:0}
+  .precio-que{grid-area:que}
+  .precio>.precio-valor{grid-area:valor;font-size:1.25rem}
+  .precio>.precio-fecha{grid-area:fecha;color:var(--tinta-2)}
+  .precio-evolucion{grid-area:evolucion;justify-self:end}
+  .precio-anterior{grid-area:anterior;margin-top:.7rem}
+  .precio-mes,.precio-vacio{grid-area:mes;margin-top:.7rem}
+  .precio>.precio-vacio{text-align:right}
+  .precio-fuente{grid-area:fuente;margin-top:.7rem;padding-left:1.7rem!important}
+  .precio-que:has(>:focus-visible){outline-offset:5px}
+  .precio-que:has(>:focus-visible)::after{right:-10px;bottom:-10px}
+}
+@media (max-width:759.98px){
+  .precios-portada{padding-block:1.25rem 1.5rem}
+  .precios-dias .boton{min-width:4.5rem}
+  .precio{grid-template:"que que" auto "valor evolucion" auto "fecha evolucion" auto "anterior anterior" auto "mes mes" auto "fuente fuente" auto / 1fr auto;padding-bottom:1.2rem}
+  .precio>*,.precios-tabla :is(.precio-valor,.precio-fecha,.precio-anterior,.precio-mes),.precio>.precio-vacio{text-align:left}
+  .precio>.precio-valor,.precio-evolucion{margin-top:.7rem}
+  .precio-evolucion{align-self:center}
+  .precio-mes{margin-top:0}
+  .precio-vacio{grid-area:anterior}
+  .precio :is(.precio-anterior,.precio-mes) .precio-nota{display:inline}
+  .precio-fuente{padding-left:0!important}
+}

@@ -1,0 +1,124 @@
+{
+  "series": [
+    {
+      "id": "euro",
+      "nombre": "1 euro en dólares",
+      "unidad": "$",
+      "decimales": 4,
+      "fuente": "Banco Central Europeo",
+      "enlace": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "nota": "Cambio oficial de cada día laborable.",
+      "puntos": [
+        ["2026-12-21", 1.0707]
+      ]
+    },
+    {
+      "id": "gasolina95",
+      "nombre": "Gasolina 95",
+      "unidad": "€/l",
+      "decimales": 3,
+      "fuente": "Ministerio para la Transición Ecológica",
+      "enlace": "https://geoportalgasolineras.es/",
+      "nota": "Media de las gasolineras de España.",
+      "puntos": [
+        ["2026-12-22", 1.433]
+      ]
+    },
+    {
+      "id": "diesel",
+      "nombre": "Diésel",
+      "unidad": "€/l",
+      "decimales": 3,
+      "fuente": "Ministerio para la Transición Ecológica",
+      "enlace": "https://geoportalgasolineras.es/",
+      "nota": "Media de las gasolineras de España.",
+      "puntos": [
+        ["2026-12-22", 1.605]
+      ]
+    },
+    {
+      "id": "luz",
+      "nombre": "Luz, media del día",
+      "unidad": "€/kWh",
+      "decimales": 4,
+      "fuente": "Red Eléctrica",
+      "enlace": "https://www.esios.ree.es/es/pvpc",
+      "nota": "Tarifa regulada (PVPC).",
+      "puntos": [
+        ["2026-12-22", 0.2021]
+      ]
+    },
+    {
+      "id": "ram_ddr5_32",
+      "nombre": "RAM DDR5 de 32 GB, en tienda",
+      "unidad": "€",
+      "decimales": 0,
+      "fuente": "El Folio",
+      "enlace": "https://elfolio.es/precio-de-la-memoria-ram-ddr4-y-ddr5/",
+      "nota": "Media de las tiendas españolas. Se anota cada noche el último dato publicado.",
+      "puntos": [
+        ["2026-12-22", 739]
+      ]
+    },
+    {
+      "id": "chip_ddr5",
+      "nombre": "Chip de memoria DDR5 de 16 Gb",
+      "unidad": "$",
+      "decimales": 2,
+      "fuente": "TrendForce",
+      "enlace": "https://www.trendforce.com/price",
+      "nota": "Lo que pagan los fabricantes por cada chip suelto.",
+      "puntos": [
+        ["2026-12-22", 50.17]
+      ]
+    },
+    {
+      "id": "chip_ddr4",
+      "nombre": "Chip de memoria DDR4 de 16 Gb",
+      "unidad": "$",
+      "decimales": 2,
+      "fuente": "TrendForce",
+      "enlace": "https://www.trendforce.com/price",
+      "nota": "Lo que pagan los fabricantes por cada chip suelto.",
+      "puntos": [
+        ["2026-12-22", 66.0]
+      ]
+    },
+    {
+      "id": "cobre",
+      "nombre": "Cobre",
+      "unidad": "€/t",
+      "decimales": 0,
+      "fuente": "Westmetall",
+      "enlace": "https://www.westmetall.com/en/markdaten.php",
+      "nota": "Precio por tonelada en la Bolsa de Metales de Londres. Se anota cada noche el último dato publicado.",
+      "puntos": [
+        ["2026-12-22", 11171]
+      ]
+    },
+    {
+      "id": "aluminio",
+      "nombre": "Aluminio",
+      "unidad": "€/t",
+      "decimales": 0,
+      "fuente": "Westmetall",
+      "enlace": "https://www.westmetall.com/en/markdaten.php",
+      "nota": "Precio por tonelada en la Bolsa de Metales de Londres. Se anota cada noche el último dato publicado.",
+      "puntos": [
+        ["2026-12-22", 2704]
+      ]
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "unidad": "€/onza",
+      "decimales": 0,
+      "fuente": "Westmetall y Euronews",
+      "enlace": "https://www.westmetall.com/en/markdaten.php",
+      "nota": "Precio de la onza troy (31,1 gramos). Se anota cada noche el último dato publicado.",
+      "puntos": [
+        ["2026-12-22", 3403]
+      ]
+    }
+  ]
+}
