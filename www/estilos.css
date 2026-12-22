@@ -73,19 +73,18 @@ main:focus{outline:none}
 
 /* ---------- Avisos urgentes ---------- */
 
-.aviso,.aviso-plegado{background:var(--rojo);color:#fff;font-size:1.0625rem;line-height:1.38}
-.aviso{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.2rem 1.25rem;padding:.9rem var(--margen) 1rem}
-.aviso-hora{font-weight:700}
-.aviso-titulo{font-size:1.3125rem;font-weight:700;line-height:1.2;text-wrap:balance}
-.aviso-cuerpo{display:grid;gap:.35rem;max-width:125ch;text-wrap:pretty}
+.aviso{background:var(--rojo);color:#fff;font-size:1.0625rem;line-height:1.38}
+.aviso + .aviso{border-top:1px solid rgb(255 255 255/.4)}
+.aviso summary{display:grid;grid-template-columns:9.5rem minmax(0,1fr) auto;align-items:center;gap:0 1.25rem;min-height:2.75rem;padding:.4rem var(--margen);font-weight:700;cursor:pointer}
+.aviso summary::after{content:'';width:.6rem;height:.6rem;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.aviso[open] summary{padding-top:.8rem}
+.aviso[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.aviso-titulo{line-height:1.2;text-wrap:balance}
+.aviso[open] .aviso-titulo{font-size:1.3125rem}
+.aviso-cuerpo{display:grid;gap:.35rem;max-width:125ch;padding:0 var(--margen) 1rem calc(var(--margen) + 10.75rem);text-wrap:pretty}
 .aviso-fuente{white-space:nowrap}
-.aviso-plegado{border-top:1px solid rgb(255 255 255/.4)}
-.aviso-plegado summary{display:flex;align-items:center;gap:.8rem;min-height:2.75rem;padding:.4rem var(--margen);cursor:pointer}
-.aviso-plegado summary::after{content:'';flex:none;width:.5rem;height:.5rem;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
-.aviso-plegado[open] summary::after{transform:translateY(2px) rotate(225deg)}
-.aviso-plegado .aviso-cuerpo{padding:0 var(--margen) 1rem}
 #avisos :focus-visible{outline-color:#fff}
-.aviso-plegado summary:focus-visible{outline-offset:-4px}
+.aviso summary:focus-visible{outline-offset:-4px}
 
 /* ---------- Portada: el título gigante ---------- */
 
@@ -315,7 +314,10 @@ body:not(.con-pestanas) .novedad{bottom:0;padding-bottom:calc(.6rem + env(safe-a
   .barra{flex-wrap:wrap;padding-block:.6rem 0}
   .barra nav{order:3;width:100%;justify-content:space-between;gap:.5rem}
   .barra nav a{display:flex;align-items:center;min-height:2.75rem;padding:.2rem 0 0}
-  .aviso{grid-template-columns:minmax(0,1fr)}
+  .aviso summary{grid-template-columns:minmax(0,1fr) auto}
+  .aviso-hora,.aviso-titulo{grid-column:1}
+  .aviso summary::after{grid-area:1/2/span 2}
+  .aviso-cuerpo{padding-left:var(--margen)}
   .portada{gap:1.75rem;padding-block:1.25rem 1.5rem}
   h1.palabras{font-size:min(6rem,12cqi)}
   .entradilla{margin-top:.9rem;font-size:1.1875rem}

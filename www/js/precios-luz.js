@@ -22,7 +22,7 @@ export function portadaDePrecios({ dias, elegido, fuente, ahora, alElegir }) {
       crear('div', { class: 'precios-luz-cabecera' },
         crear('h2', { id: 'precios-luz-nombre' }, 'Luz por horas'),
         dias.hoy && dias.manana && botonesDeDia(elegido, alElegir)),
-      hayLuz ? luzDelDia(NOMBRES[elegido], dias[elegido], mejores.resaltar[elegido], ahora) : avisoSinLuz(),
+      hayLuz ? luzDelDia(NOMBRES[elegido], dias[elegido], elegido === 'hoy' ? mejores.deHoy : mejores.deManana, ahora) : avisoSinLuz(),
       hayLuz && pieDeLuz(dias, fuente)));
 }
 

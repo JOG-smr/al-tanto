@@ -22,26 +22,26 @@ export function fraseDeLaHora(horas, posicion) {
 }
 
 /**
- * Las tres horas seguidas más baratas de cada día. Si las de hoy ya han pasado, también
- * las mejores de lo que queda. `resaltar` es el tramo que se marca en las barras de cada día.
+ * Las tres horas seguidas más baratas de cada día. Si las de hoy ya han pasado, también la hora
+ * más barata de las que quedan: por la noche, tres seguidas incluirían alguna de las más caras.
  */
 export function mejoresHoras({ hoy, manana }, ahora) {
   const actual = hoy ? posicionDeAhora(hoy.horas, ahora) : -1;
   const deHoy = hoy && tramoMasBarato(hoy.horas);
   const yaHanPasado = Boolean(deHoy) && actual > deHoy.fin;
-  const quedan = yaHanPasado ? tramoMasBarato(hoy.horas, 3, actual) : null;
+  const queda = yaHanPasado ? tramoMasBarato(hoy.horas, 1, actual) : null;
   const deManana = manana && tramoMasBarato(manana.horas);
-  return { deHoy, yaHanPasado, quedan, deManana, resaltar: { hoy: yaHanPasado ? quedan : deHoy, manana: deManana } };
+  return { deHoy, yaHanPasado, queda, deManana };
 }
 
 /** El consejo, en trozos: textos y { fuerte: 'de 13 a 16 h.' } para lo que va en negrita. */
-export function consejo({ deHoy, yaHanPasado, quedan, deManana }, { hoy, manana }) {
+export function consejo({ deHoy, yaHanPasado, queda, deManana }, { hoy, manana }) {
   const fuerte = ({ horas }, tramo) => ({ fuerte: `${intervalo(horas, tramo.inicio, tramo.fin)}.` });
   if (!deHoy) return deManana ? ['Las tres horas seguidas más baratas de mañana: ', fuerte(manana, deManana)] : [];
   const trozos = yaHanPasado
     ? [`Las tres horas seguidas más baratas de hoy, ${intervalo(hoy.horas, deHoy.inicio, deHoy.fin)}, ya han pasado.`]
     : ['Las tres horas seguidas más baratas de hoy: ', fuerte(hoy, deHoy)];
-  if (quedan) trozos.push(' De lo que queda, las mejores son ', fuerte(hoy, quedan));
+  if (queda) trozos.push(' De lo que queda, la más barata es ', fuerte(hoy, queda));
   if (deManana) trozos.push(' Mañana serán ', fuerte(manana, deManana));
   return trozos;
 }

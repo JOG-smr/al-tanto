@@ -8,10 +8,12 @@ import { avisosActivos, cuandoFueElAviso } from './vigencia.js';
  * Prepara la franja. `recibir` guarda los avisos nuevos y `repasar`, que se llama cada minuto,
  * quita los que ya han terminado. Solo se repinta si algo cambia: la franja es aria-live, y
  * repintarla sin motivo haría que los lectores de pantalla la leyeran otra vez.
+ * `desplegar` dice si el último aviso se ve entero o solo su título.
  */
 export function prepararAvisos(franja) {
   let avisos = [];
   let pintado = '[]';
+  let entero = true;
 
   function repasar(ahora = new Date()) {
     const activos = avisosActivos(avisos, ahora).map((aviso) => ({ ...aviso, cuando: cuandoFueElAviso(aviso.fecha, ahora) }));
@@ -19,9 +21,8 @@ export function prepararAvisos(franja) {
     if (contenido === pintado) return;
     pintado = contenido;
 
-    const [ultimo, ...anteriores] = activos;
     conservarSitio(() => {
-      franja.replaceChildren(...(ultimo ? [crearAviso(ultimo), ...anteriores.map(crearPlegado)] : []));
+      franja.replaceChildren(...activos.map((aviso, i) => crearAviso(aviso, i === 0 && entero)));
     });
   }
 
@@ -30,18 +31,18 @@ export function prepararAvisos(franja) {
     repasar();
   }
 
-  return { recibir, repasar };
+  function desplegar(siONo) {
+    if (siONo === entero) return;
+    entero = siONo;
+    if (franja.firstElementChild) franja.firstElementChild.open = entero;
+  }
+
+  return { recibir, repasar, desplegar };
 }
 
-function crearAviso({ cuando, titulo, ...aviso }) {
-  return crear('div', { class: 'aviso' },
-    crear('p', { class: 'aviso-hora' }, cuando),
-    crear('div', { class: 'aviso-cuerpo' }, crear('p', { class: 'aviso-titulo' }, sinCortes(titulo)), crearDetalle(aviso)));
-}
-
-function crearPlegado({ cuando, titulo, ...aviso }) {
-  return crear('details', { class: 'aviso-plegado' },
-    crear('summary', {}, crear('span', {}, crear('b', { class: 'aviso-hora' }, cuando), ` ${sinCortes(titulo)}`)),
+function crearAviso({ cuando, titulo, ...aviso }, abierto) {
+  return crear('details', { class: 'aviso', open: abierto },
+    crear('summary', {}, crear('span', { class: 'aviso-hora' }, cuando), crear('span', { class: 'aviso-titulo' }, sinCortes(titulo))),
     crear('div', { class: 'aviso-cuerpo' }, crearDetalle(aviso)));
 }
 

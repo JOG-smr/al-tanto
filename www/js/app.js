@@ -64,6 +64,7 @@ function mostrar(nueva, ruta) {
   contenido.replaceChildren(vista.nodo);
   document.title = `${vista.titulo} | Al tanto`;
   marcarSeccion(ruta);
+  avisos.desplegar(ruta.vista === 'informe'); // En las demás vistas ocuparía media pantalla.
   pintarPestanas();
   if (vista.dia >= ultimoInforme) novedad.replaceChildren();
 
