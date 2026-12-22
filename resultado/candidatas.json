@@ -1,0 +1,696 @@
+[
+ {
+  "url": "https://www.incibe.es/ciudadania/avisos/feed",
+  "final": "https://www.incibe.es/ciudadania/avisos/feed",
+  "estado": 200,
+  "tipo": "application/rss+xml; charset=utf-8",
+  "ms": 4763,
+  "largo": 166622,
+  "elementos": 10,
+  "fecha": "Tue, 22 Dec 2026 13:15:24 +0000",
+  "titulos": [
+   "Avisos",
+   "Recomendaciones de ciberseguridad ante ciberincidentes",
+   "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
+   "Un falso concurso de baile permite a los ciberdelincuentes utilizar tu cuenta de WhatsApp",
+   "Los ciberdelincuentes están utilizando cuentas de WhatsApp en iPhone sin actualizar para pedir dinero a sus contactos"
+  ]
+ },
+ {
+  "url": "https://www.incibe.es/feed/avisos-seguridad/all",
+  "final": "https://www.incibe.es/feed/avisos-seguridad/all",
+  "estado": 404,
+  "tipo": "text/html; charset=utf-8",
+  "ms": 1239,
+  "largo": 258225,
+  "elementos": 0,
+  "titulos": [
+   "Página no encontrada | INCIBE | INCIBE"
+  ]
+ },
+ {
+  "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
+  "ms": 15001,
+  "error": "TimeoutError The operation was aborted due to timeout "
+ },
+ {
+  "url": "https://openai.com/news/rss.xml",
+  "final": "https://openai.com/news/rss.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=utf-8",
+  "ms": 104,
+  "largo": 914241,
+  "elementos": 1488,
+  "fecha": "Tue, 22 Dec 2026 00:00:00 GMT",
+  "titulos": [
+   "<![CDATA[OpenAI News]]>",
+   "OpenAI News",
+   "<![CDATA[Opening an OpenAI Office in Canada]]>",
+   "<![CDATA[Introducing OpenAI Voyager]]>",
+   "<![CDATA[GPT-Ada helps physicists make progress on decades-old problems]]>"
+  ]
+ },
+ {
+  "url": "https://openai.com/blog/rss.xml",
+  "final": "https://openai.com/news/rss.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=utf-8",
+  "ms": 97,
+  "largo": 914241,
+  "elementos": 1488,
+  "fecha": "Tue, 22 Dec 2026 00:00:00 GMT",
+  "titulos": [
+   "<![CDATA[OpenAI News]]>",
+   "OpenAI News",
+   "<![CDATA[Opening an OpenAI Office in Canada]]>",
+   "<![CDATA[Introducing OpenAI Voyager]]>",
+   "<![CDATA[GPT-Ada helps physicists make progress on decades-old problems]]>"
+  ]
+ },
+ {
+  "url": "https://blog.google/technology/ai/rss/",
+  "final": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+  "estado": 200,
+  "tipo": "application/xml; charset=utf-8",
+  "ms": 146,
+  "largo": 31825,
+  "elementos": 20,
+  "fecha": "Mon, 21 Dec 2026 16:00:00 +0000",
+  "titulos": [
+   "AI",
+   "AI",
+   "70 of our most helpful tips and prompts of 2026",
+   "70 of our most helpful tips and prompts of 2026",
+   "Contributor"
+  ]
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+  "final": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+  "estado": 200,
+  "tipo": "application/xml; charset=utf-8",
+  "ms": 51,
+  "largo": 31825,
+  "elementos": 20,
+  "fecha": "Mon, 21 Dec 2026 16:00:00 +0000",
+  "titulos": [
+   "AI",
+   "AI",
+   "70 of our most helpful tips and prompts of 2026",
+   "70 of our most helpful tips and prompts of 2026",
+   "Contributor"
+  ]
+ },
+ {
+  "url": "https://www.chollometro.com/rss/populares",
+  "final": "https://www.chollometro.com/rss/subiendo",
+  "estado": 200,
+  "tipo": "text/xml; charset=utf-8",
+  "ms": 351,
+  "largo": 41041,
+  "elementos": 30,
+  "fecha": "Tue, 22 Dec 2026 16:44:54 +0100",
+  "titulos": [
+   "Chollometro",
+   "<![CDATA[180° - ¡El Gordo acaba en 76 y Carl’s Jr. te descuenta un 76% en hamburguesas!]]>",
+   "<![CDATA[229° - DISPLAY BATTLE BOUNCERS MONSTER MADNESS]]>",
+   "<![CDATA[251° - GRATIS :: 11th Hour Vol 1 Part 1 | Cómics]]>",
+   "<![CDATA[191° - The North Face Camiseta Hombre]]>"
+  ]
+ },
+ {
+  "url": "https://www.chollometro.com/rss/hot",
+  "final": "https://www.chollometro.com/rss/subiendo",
+  "estado": 200,
+  "tipo": "text/xml; charset=utf-8",
+  "ms": 298,
+  "largo": 41041,
+  "elementos": 30,
+  "fecha": "Tue, 22 Dec 2026 16:44:54 +0100",
+  "titulos": [
+   "Chollometro",
+   "<![CDATA[184° - ¡El Gordo acaba en 76 y Carl’s Jr. te descuenta un 76% en hamburguesas!]]>",
+   "<![CDATA[229° - DISPLAY BATTLE BOUNCERS MONSTER MADNESS]]>",
+   "<![CDATA[251° - GRATIS :: 11th Hour Vol 1 Part 1 | Cómics]]>",
+   "<![CDATA[191° - The North Face Camiseta Hombre]]>"
+  ]
+ },
+ {
+  "url": "https://www.chollometro.com/rss",
+  "final": "https://www.chollometro.com/rss/nuevos",
+  "estado": 200,
+  "tipo": "text/xml; charset=utf-8",
+  "ms": 294,
+  "largo": 74360,
+  "elementos": 30,
+  "fecha": "Tue, 22 Dec 2026 16:47:08 +0100",
+  "titulos": [
+   "Chollometro",
+   "<![CDATA[Chaqueta Puma Teamliga Hybrid - En negro por 24€]]>",
+   "<![CDATA[Sartén de Acero inoxidable de 26cm - Tefal Comfort Max]]>",
+   "<![CDATA[QPAD DX900 Ratón Gaming Inalámbrico 16000 DPI Negro]]>",
+   "<![CDATA[Orbegozo CG 4061 Cafetera de Goteo 12 Tazas 750W 1.25 L]]>"
+  ]
+ },
+ {
+  "url": "https://feeds.weblogssl.com/compradiccion",
+  "final": "https://www.compradiccion.com/feedburner.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 375,
+  "largo": 248112,
+  "elementos": 12,
+  "fecha": "Tue, 22 Dec 2026 15:50:43 +0000",
+  "titulos": [
+   "Compradicción",
+   "<![CDATA[Carrefour pone a la venta un radiador con temporizador y mando a distancia para no pasar frío en el escritorio este invierno  ]]>",
+   "<![CDATA[Las devoluciones del Black Friday llegan al outlet de El Corte Inglés con portátiles, móviles y televisores rebajados ]]>",
+   "<![CDATA[¡Pepinazo gaming por 869 € en MediaMarkt! Un portátil Lenovo con Ryzen 7 y RTX 5050 para jugar a 1080p sin dejarte un dineral]]>",
+   "<![CDATA[Sprinter saca su mejor arma contra el frío polar: la chaqueta Columbia Chestnut con forro térmico y resistencia a la lluvia  ]]>"
+  ]
+ },
+ {
+  "url": "https://www.compradiccion.com/feedburner.xml",
+  "final": "https://www.compradiccion.com/feedburner.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 78,
+  "largo": 248112,
+  "elementos": 12,
+  "fecha": "Tue, 22 Dec 2026 15:49:57 +0000",
+  "titulos": [
+   "Compradicción",
+   "<![CDATA[Carrefour pone a la venta un radiador con temporizador y mando a distancia para no pasar frío en el escritorio este invierno  ]]>",
+   "<![CDATA[Las devoluciones del Black Friday llegan al outlet de El Corte Inglés con portátiles, móviles y televisores rebajados ]]>",
+   "<![CDATA[¡Pepinazo gaming por 869 € en MediaMarkt! Un portátil Lenovo con Ryzen 7 y RTX 5050 para jugar a 1080p sin dejarte un dineral]]>",
+   "<![CDATA[Sprinter saca su mejor arma contra el frío polar: la chaqueta Columbia Chestnut con forro térmico y resistencia a la lluvia  ]]>"
+  ]
+ },
+ {
+  "url": "https://rss.dw.com/xml/rss-sp-all",
+  "final": "https://rss.dw.com/xml/rss-sp-all",
+  "estado": 200,
+  "tipo": "application/xml; charset=UTF-8",
+  "ms": 2177,
+  "largo": 10458,
+  "elementos": 16,
+  "fecha": "Tue, 22 Dec 2026 15:49:19 GMT",
+  "titulos": [
+   "Deutsche Welle: DW.COM Spanish",
+   "Deutsche Welle: DW.COM Spanish",
+   "Merz rechaza impulsar un proceso para ilegalizar el partido AfD",
+   "¿Socava la ocupación israelí del sur de Siria la seguridad de Israel?",
+   "Alemania frustra un ataque contra una empresa de drones para Ucrania"
+  ]
+ },
+ {
+  "url": "https://rss.dw.com/rdf/rss-sp-all",
+  "final": "https://rss.dw.com/rdf/rss-sp-all",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 23,
+  "largo": 15689,
+  "elementos": 17,
+  "titulos": [
+   "Deutsche Welle: DW.COM Spanish",
+   "DW",
+   "Merz rechaza impulsar un proceso para ilegalizar el partido AfD",
+   "¿Socava la ocupación israelí del sur de Siria la seguridad de Israel?",
+   "Alemania frustra un ataque contra una empresa de drones para Ucrania"
+  ]
+ },
+ {
+  "url": "https://valenciaplaza.com/feed",
+  "final": "https://valenciaplaza.com/feed",
+  "estado": 200,
+  "tipo": "application/rss+xml; charset=UTF-8",
+  "ms": 101,
+  "largo": 695903,
+  "elementos": 100,
+  "fecha": "Tue, 22 Dec 2026 13:02:20 +0100",
+  "titulos": [
+   "<![CDATA[Valencia Plaza | Valencia Plaza]]>",
+   "<![CDATA[Valencia Plaza | Valencia Plaza]]>",
+   "<![CDATA[El Consell paraliza la plataforma de autobuses entre Xirivella y València para estudiar la llegada del metro]]>",
+   "<![CDATA[El 11.076, el 'Gordo' del Sorteo de Navidad 2026, dotado con 4.000.000 de euros a la serie]]>",
+   "<![CDATA[El segundo premio se queda en la Comunitat: Dénia, Santa Pola, Manises y Sagunt reparten el 41.078]]>"
+  ]
+ },
+ {
+  "url": "https://valenciaplaza.com/rss",
+  "final": "https://valenciaplaza.com/rss/",
+  "estado": 200,
+  "tipo": "application/rss+xml; charset=UTF-8",
+  "ms": 159,
+  "largo": 22792,
+  "elementos": 20,
+  "fecha": "Tue, 22 Dec 2026 16:32:14 +0100",
+  "titulos": [
+   "<![CDATA[Valencia Plaza]]>",
+   "| Valencia Plaza",
+   "<![CDATA[Comarca y empresa | Paiporta se llena de magia e imaginación esta Navidad con una exposición especial de Playmobil]]>",
+   "<![CDATA[Arquitectura y patrimonio | El Museu de Prehistòria alumbra la historia de la necrópolis ibérica de Casa del Monte]]>",
+   "<![CDATA[València | València respalda la inversión de FGV para mejorar la red de Metrovalencia]]>"
+  ]
+ },
+ {
+  "url": "https://valenciaplaza.com/rss/feed",
+  "final": "https://valenciaplaza.com/rss/feed",
+  "estado": 200,
+  "tipo": "application/rss+xml; charset=UTF-8",
+  "ms": 137,
+  "largo": 22792,
+  "elementos": 20,
+  "fecha": "Tue, 22 Dec 2026 16:32:14 +0100",
+  "titulos": [
+   "<![CDATA[Valencia Plaza]]>",
+   "| Valencia Plaza",
+   "<![CDATA[Comarca y empresa | Paiporta se llena de magia e imaginación esta Navidad con una exposición especial de Playmobil]]>",
+   "<![CDATA[Arquitectura y patrimonio | El Museu de Prehistòria alumbra la historia de la necrópolis ibérica de Casa del Monte]]>",
+   "<![CDATA[València | València respalda la inversión de FGV para mejorar la red de Metrovalencia]]>"
+  ]
+ },
+ {
+  "url": "https://www.lasprovincias.es/rss/2.0/portada/",
+  "final": "https://www.lasprovincias.es/rss/2.0/portada/",
+  "estado": 200,
+  "tipo": "application/xml",
+  "ms": 48,
+  "largo": 47127,
+  "elementos": 100,
+  "fecha": "Tue, 22 Dec 2026 16:43:52 +0100",
+  "titulos": [
+   "RSS de noticias de portada",
+   "El fallo de las presentadoras de TVE en el sorteo de la Lotería de Navidad: «No, no, no»",
+   "Arrestan al menor que mató de una cuchillada en el pecho a un joven en Bolbaite",
+   "Mucho chasco y sin Gordo: la Comunitat recibe la caricia de fortuna más leve de la lotería en una década",
+   "Sedaví reparte 180.000 euros del cuarto premio: «Le ha tocado a una clienta habitual, estaba muy emocionada»"
+  ]
+ },
+ {
+  "url": "https://www.lasprovincias.es/rss/2.0/?section=ultima-hora",
+  "final": "https://www.lasprovincias.es/rss/2.0/?section=ultima-hora",
+  "estado": 200,
+  "tipo": "application/xml",
+  "ms": 11,
+  "largo": 108306,
+  "elementos": 100,
+  "fecha": "Tue, 22 Dec 2026 16:27:19 +0100",
+  "titulos": [
+   "RSS de noticias de ultima-hora",
+   "La Diputación Permanente convalida las últimas medidas económicas de Sánchez",
+   "'Sí quiero' en el Teatro Real y el vecino que nació en el día afortunado: las anécdotas de la jornada",
+   "Mucho chasco y sin Gordo: la Comunitat recibe la caricia de fortuna más leve de la lotería en una década",
+   "Requena invierte 600.000 euros en la primera fase de rehabilitación de su centenaria plaza de Toros"
+  ]
+ },
+ {
+  "url": "https://www.xataka.com/feedburner.xml",
+  "final": "https://www.xataka.com/feedburner.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 113,
+  "largo": 402797,
+  "elementos": 30,
+  "fecha": "Tue, 22 Dec 2026 15:49:07 +0000",
+  "titulos": [
+   "Xataka",
+   "<![CDATA[China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel]]>",
+   "<![CDATA[Xbox Live sufre una caída que afecta al inicio de sesión y al juego online]]>",
+   "<![CDATA[Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te admiren\" ]]>",
+   "<![CDATA[Nintendo muestra el primer tráiler oficial de la película de 'The Legend of Zelda' ]]>"
+  ]
+ },
+ {
+  "url": "https://feeds.weblogssl.com/xataka2",
+  "final": "https://www.xataka.com/feedburner.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 155,
+  "largo": 402797,
+  "elementos": 30,
+  "fecha": "Tue, 22 Dec 2026 15:49:07 +0000",
+  "titulos": [
+   "Xataka",
+   "<![CDATA[China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel]]>",
+   "<![CDATA[Xbox Live sufre una caída que afecta al inicio de sesión y al juego online]]>",
+   "<![CDATA[Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te admiren\" ]]>",
+   "<![CDATA[Nintendo muestra el primer tráiler oficial de la película de 'The Legend of Zelda' ]]>"
+  ]
+ },
+ {
+  "url": "https://www.genbeta.com/feedburner.xml",
+  "final": "https://www.genbeta.com/feedburner.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 132,
+  "largo": 153544,
+  "elementos": 16,
+  "fecha": "Tue, 22 Dec 2026 15:51:17 +0000",
+  "titulos": [
+   "Genbeta",
+   "<![CDATA[Así es el pueblo de Ávila donde Juan del Val y Nuria Roca se han comprado su refugio rural: arquitectura típica, pozas y ermitas en el bosque ]]>",
+   "<![CDATA[Joan Manuel Serrat, cantautor (82 años): «Mi madre trabajaba como una mula en eso que oficialmente se documenta como sus labores» ]]>",
+   "<![CDATA[Lucía (27 años) vive en un aldea casi desierta en Galicia: \"Para mí, la compra del mes ronda los 50 euros, porque entre el huerto y la recolección gasto muy poco\" ]]>",
+   "<![CDATA[Ana, 26 años, vive en Aranda de Duero y trabaja en Madrid: “Tardo tres horas, pero me sale mucho más rentable” ]]>"
+  ]
+ },
+ {
+  "url": "https://feeds.weblogssl.com/genbeta",
+  "final": "https://www.genbeta.com/feedburner.xml",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 153,
+  "largo": 153544,
+  "elementos": 16,
+  "fecha": "Tue, 22 Dec 2026 15:50:03 +0000",
+  "titulos": [
+   "Genbeta",
+   "<![CDATA[Así es el pueblo de Ávila donde Juan del Val y Nuria Roca se han comprado su refugio rural: arquitectura típica, pozas y ermitas en el bosque ]]>",
+   "<![CDATA[Joan Manuel Serrat, cantautor (82 años): «Mi madre trabajaba como una mula en eso que oficialmente se documenta como sus labores» ]]>",
+   "<![CDATA[Lucía (27 años) vive en un aldea casi desierta en Galicia: \"Para mí, la compra del mes ronda los 50 euros, porque entre el huerto y la recolección gasto muy poco\" ]]>",
+   "<![CDATA[Ana, 26 años, vive en Aranda de Duero y trabaja en Madrid: “Tardo tres horas, pero me sale mucho más rentable” ]]>"
+  ]
+ },
+ {
+  "url": "https://www.eleconomista.es/rss/rss-economia.php",
+  "final": "https://www.eleconomista.es/rss/rss-economia.php",
+  "estado": 200,
+  "tipo": "text/xml;charset=UTF-8",
+  "ms": 363,
+  "largo": 25189,
+  "elementos": 20,
+  "fecha": "",
+  "titulos": [
+   "<![CDATA[elEconomista economia]]>",
+   "<![CDATA[elEconomista]]>",
+   "<![CDATA[Aragón saca adelante sus presupuestos de 2027 con el pacto de PP y VOX pese al rechazo frontal de la oposición]]>",
+   "<![CDATA[Galicia anuncia ayudas de 44 millones para sumar jóvenes a un sector agroganadero que sostiene 100.000 empleos]]>",
+   "<![CDATA[El primer presupuesto de PP y Vox en Andalucía ve la luz bajo la promesa de \"seguir cambiando\" la región]]>"
+  ]
+ },
+ {
+  "url": "https://www.eleconomista.es/rss/rss-portada.php",
+  "final": "https://www.eleconomista.es/rss/rss-portada.php",
+  "estado": 404,
+  "tipo": "text/html; charset=UTF-8",
+  "ms": 599,
+  "largo": 16,
+  "elementos": 0,
+  "titulos": []
+ },
+ {
+  "url": "https://maldita.es/feed/",
+  "final": "https://maldita.es/feed",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 1275,
+  "largo": 3239007,
+  "elementos": 50,
+  "fecha": "Tue, 22 Dec 2026 15:59:36 +0100",
+  "titulos": [
+   "Maldita.es — Periodismo para que no te la cuelen",
+   "Cómo puedes proteger tus datos ante la oleada de ciberataques en España acelerada por la IA",
+   "Por qué las hormonas presentes de forma natural en la leche de vaca no suponen un riesgo para tu salud",
+   "No, los responsables del incendio de esta capilla en Gales no son dos &quot;musulmanes pakistaníes&quot;: la Policía afirma que son dos adolescentes del condado galés de Neath Port Talbot",
+   "El vídeo de una supuesta “banda de musulmanes” atracando un centro comercial en Reino Unido: la Policía indica que son estudiantes y que no se registraron “robos masivos” ni “actos de violencia significativos”"
+  ]
+ },
+ {
+  "url": "https://maldita.es/malditobulo/feed/",
+  "final": "https://maldita.es/malditobulo/feed",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 591,
+  "largo": 2454420,
+  "elementos": 50,
+  "fecha": "Tue, 22 Dec 2026 12:28:54 +0100",
+  "titulos": [
+   "Maldita.es / Maldito Bulo",
+   "Contexto y desinformaciones sobre supuestos boicots a mercados navideños y celebraciones de Navidad en Europa",
+   "La conspiración del &apos;caso Bar España&apos;: condenas de entre ocho meses y más de 14 años a los seis acusados por delitos contra la integridad moral y calumnias",
+   "No, El Confidencial no publicó un audio de Florentino Pérez llamando “subnormales” a los madridistas: es una imagen editada",
+   "No, Rajoy y Fraga no salen en esta foto con varios narcotraficantes &quot;de la Mafia Gallega&quot;"
+  ]
+ },
+ {
+  "url": "https://www.newtral.es/feed/",
+  "final": "https://www.newtral.es/feed/",
+  "estado": 200,
+  "tipo": "application/rss+xml; charset=UTF-8",
+  "ms": 448,
+  "largo": 85881,
+  "elementos": 10,
+  "fecha": "Tue, 22 Dec 2026 14:55:47 +0000",
+  "titulos": [
+   "Newtral",
+   "Newtral",
+   "La IA acelera el descubrimiento de puntos débiles y siembra el calendario de intentos de ciberataques en diciembre",
+   "Esta imagen de dos niños sentados frente a su casa inundada por el fenómeno El Niño en Perú es falsa",
+   "Este vídeo no muestra “cómo eran tratados los menores en la isla Epstein”, son imágenes de un ‘escape room’"
+  ]
+ },
+ {
+  "url": "https://www.newtral.es/zona-verificacion/fakes/feed/",
+  "final": "https://www.newtral.es/zona-verificacion/fakes/feed/",
+  "estado": 200,
+  "tipo": "text/html; charset=UTF-8",
+  "ms": 737,
+  "largo": 228659,
+  "elementos": 0,
+  "titulos": [
+   "Fakes | Newtral"
+  ]
+ },
+ {
+  "url": "https://www.meneame.net/rss",
+  "final": "https://www.meneame.net/rss",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 340,
+  "largo": 124545,
+  "elementos": 50,
+  "fecha": "Tue, 22 Dec 2026 15:45:02 +0000",
+  "titulos": [
+   "Menéame: publicadas",
+   "Menéame: publicadas",
+   "Rajoy y Feijoó en peligro. Dolset avisa que la Kitchen era la menor de 167 operaciones ilegales",
+   "«Este año, nada de política», dice la abuela Encarnación con una esvástica tatuada en la frente",
+   "Empresario de Torrepacheco declara, durante su entrevista en Boca de Todos, el haber atropellado con su coche a un inmigrante"
+  ]
+ },
+ {
+  "url": "https://www.meneame.net/rss?status=published",
+  "final": "https://www.meneame.net/rss?status=published",
+  "estado": 200,
+  "tipo": "text/xml; charset=UTF-8",
+  "ms": 332,
+  "largo": 124562,
+  "elementos": 50,
+  "fecha": "Tue, 22 Dec 2026 15:45:02 +0000",
+  "titulos": [
+   "Menéame: publicadas",
+   "Menéame: publicadas",
+   "Rajoy y Feijoó en peligro. Dolset avisa que la Kitchen era la menor de 167 operaciones ilegales",
+   "«Este año, nada de política», dice la abuela Encarnación con una esvástica tatuada en la frente",
+   "Empresario de Torrepacheco declara, durante su entrevista en Boca de Todos, el haber atropellado con su coche a un inmigrante"
+  ]
+ },
+ {
+  "url": "https://masto.es/api/v1/trends/links?limit=20",
+  "final": "https://masto.es/api/v1/trends/links?limit=20",
+  "estado": 200,
+  "tipo": "application/json; charset=utf-8",
+  "ms": 319,
+  "largo": 26474,
+  "elementos": 0,
+  "titulos": []
+ },
+ {
+  "url": "https://mastodon.social/api/v1/trends/links?limit=20",
+  "final": "https://mastodon.social/api/v1/trends/links?limit=20",
+  "estado": 200,
+  "tipo": "application/json; charset=utf-8",
+  "ms": 4449,
+  "largo": 26377,
+  "elementos": 0,
+  "titulos": []
+ },
+ {
+  "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
+  "final": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
+  "estado": 503,
+  "tipo": "text/html; charset=us-ascii",
+  "ms": 405,
+  "largo": 326,
+  "elementos": 0,
+  "titulos": []
+ },
+ {
+  "url": "https://sedeaplicaciones.minetur.gob.es/",
+  "final": "https://sedeaplicaciones.minetur.gob.es/",
+  "estado": 200,
+  "tipo": "text/html",
+  "ms": 335,
+  "largo": 196,
+  "elementos": 0,
+  "titulos": [
+   "Redirigiendo"
+  ]
+ },
+ {
+  "url": "https://geoportalgasolineras.es/",
+  "final": "https://geoportalgasolineras.es/",
+  "estado": 200,
+  "tipo": "text/html;charset=ISO-8859-1",
+  "ms": 544,
+  "largo": 28458,
+  "elementos": 0,
+  "titulos": [
+   "Geoportal"
+  ]
+ },
+ {
+  "url": "https://www.lavanguardia.com/rss/local/valencia.xml",
+  "final": "https://www.lavanguardia.com/rss/local/valencia.xml",
+  "estado": 200,
+  "tipo": "application/xml",
+  "ms": 140,
+  "largo": 292673,
+  "elementos": 102,
+  "fecha": "22 Dec 2026 10:26:33 +0100",
+  "titulos": [
+   "Comunidad Valenciana",
+   "Comunidad Valenciana",
+   "El segundo y varios quintos premios en Manises alegran la jornada de Lotería en Valencia",
+   "La jueza decreta la libertad con cargos y orden de alejamiento para el agresor de Mazón",
+   "¿Hay demasiados ciclistas en la Costa Blanca? La polémica recorre Europa"
+  ]
+ },
+ {
+  "url": "https://www.elperiodicodeespana.com/es/rss/rss_portada.xml",
+  "ms": 342,
+  "error": "TypeError fetch failed ECONNREFUSED"
+ },
+ {
+  "url": "https://www.informacion.es/rss/",
+  "final": "https://www.informacion.es/rss/",
+  "estado": 403,
+  "tipo": "text/html; charset=utf-8",
+  "ms": 164,
+  "largo": 437,
+  "elementos": 0,
+  "titulos": [
+   "403 WAF Forbidden"
+  ]
+ },
+ {
+  "url": "https://www.abc.es/rss/2.0/portada/",
+  "final": "https://www.abc.es/rss/2.0/portada/",
+  "estado": 200,
+  "tipo": "application/xml",
+  "ms": 76,
+  "largo": 135279,
+  "elementos": 25,
+  "fecha": "Tue, 22 Dec 2026 16:40:18 +0100",
+  "titulos": [
+   "RSS de noticias de portada",
+   "El Constitucional paraliza la 'prioridad nacional' aprobada por PP y Vox en la Comunidad Valenciana",
+   "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán, el Senado",
+   "Vox asegura la investidura de Feijóo, pero avisa que podría llegar sin pacto para el Gobierno",
+   "El Supremo ratifica la condena por agresión sexual a Luis Rubiales por el beso a Jenni Hermoso"
+  ]
+ },
+ {
+  "url": "https://www.rtve.es/noticias/ultimas-noticias/",
+  "final": "https://www.rtve.es/noticias/ultimas-noticias/",
+  "estado": 200,
+  "tipo": "text/html; charset=ISO-8859-1",
+  "ms": 138,
+  "largo": 171435,
+  "elementos": 0,
+  "titulos": [
+   "�ltimas noticias hoy | �ltima hora en Espa�a, el mundo y deporte"
+  ]
+ },
+ {
+  "url": "https://www.lasexta.com/rss/",
+  "final": "https://www.lasexta.com/rss/",
+  "estado": 200,
+  "tipo": "text/html; charset=UTF-8",
+  "ms": 247,
+  "largo": 352692,
+  "elementos": 0,
+  "titulos": [
+   "LASEXTA | RSS"
+  ]
+ },
+ {
+  "url": "https://www.antena3.com/rss/",
+  "final": "https://www.antena3.com/rss/",
+  "estado": 200,
+  "tipo": "text/html; charset=UTF-8",
+  "ms": 329,
+  "largo": 386098,
+  "elementos": 0,
+  "titulos": [
+   "ANTENA 3 | RSS"
+  ]
+ },
+ {
+  "url": "https://www.lasprovincias.es/rss/2.0/?section=sucesos",
+  "final": "https://www.lasprovincias.es/rss/2.0/?section=sucesos",
+  "estado": 200,
+  "tipo": "application/xml",
+  "ms": 33,
+  "largo": 115051,
+  "elementos": 100,
+  "fecha": "Tue, 22 Dec 2026 16:34:37 +0100",
+  "titulos": [
+   "RSS de noticias de sucesos",
+   "Arrestan al menor que mató de una cuchillada en el pecho a un joven en Bolbaite",
+   "A prisión tres hombres por vender droga en una vivienda del centro de Gandia",
+   "Estafa amorosa: «Al no poderle dejar más dinero el 'buenos días amor' se esfumó»",
+   "Los tres hermanos menores implicados en el crimen de Bolbaite huyen con su padre tras eludir el cerco policial en Chella"
+  ]
+ },
+ {
+  "url": "https://www.lasprovincias.es/rss/2.0/sucesos/",
+  "final": "https://www.lasprovincias.es/rss/2.0/sucesos/",
+  "estado": 404,
+  "tipo": "text/html",
+  "ms": 185,
+  "largo": 258951,
+  "elementos": 0,
+  "titulos": []
+ },
+ {
+  "url": "https://www.20minutos.es/rss/sucesos/",
+  "final": "https://www.20minutos.es/rss/sucesos/",
+  "estado": 404,
+  "tipo": "text/html; charset=UTF-8",
+  "ms": 126,
+  "largo": 75455,
+  "elementos": 0,
+  "titulos": [
+   "Se ha producido un error al procesar la solicitud"
+  ]
+ },
+ {
+  "url": "https://www.europapress.es/rss/rss.aspx?ch=00066",
+  "final": "https://www.europapress.es/rss/rss.aspx?ch=00066",
+  "estado": 200,
+  "tipo": "text/xml",
+  "ms": 282,
+  "largo": 11117,
+  "elementos": 10,
+  "fecha": "Tue, 22 Dec 2026 11:55:12 GMT",
+  "titulos": [
+   "Europa Press - Nacional",
+   "Europa Press - Nacional",
+   "Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
+   "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
+   "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo"
+  ]
+ }
+]
