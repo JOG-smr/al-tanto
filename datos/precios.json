@@ -116,11 +116,12 @@
       "nombre": "RAM DDR5 de 32 GB, en tienda",
       "unidad": "€",
       "decimales": 0,
-      "fuente": "El Folio",
-      "enlace": "https://elfolio.es/precio-de-la-memoria-ram-ddr4-y-ddr5/",
-      "nota": "Media de las tiendas españolas. Se anota cada noche el último dato publicado.",
+      "fuente": "PcScan",
+      "enlace": "https://pcscan.es/mercado",
+      "nota": "Precio medio en tiendas españolas, con el más bajo de cada pieza.",
       "puntos": [
-        ["2026-12-22", 739]
+        ["2026-09-29", 687],
+        ["2026-12-22", 767]
       ]
     },
     {
