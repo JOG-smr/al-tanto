@@ -10,7 +10,7 @@ import { iso } from './lib/horas.mjs';
 import { LECTORES } from './lib/lectores/todos.mjs';
 import { FUENTES_DE_PRECIOS } from './lib/precios.mjs';
 import { prepararTitulares, titularesRescatados } from './lib/preparar.mjs';
-import { descargar, descargarJson, porTurnos } from './lib/red.mjs';
+import { ErrorDeFuente, descargar, descargarJson, porTurnos } from './lib/red.mjs';
 
 const RAIZ = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const SALIDA = join(RAIZ, '_recogida');
@@ -20,19 +20,7 @@ const A_LA_VEZ = 8;
 const ahora = new Date();
 const herramientas = { ahora, descargar, descargarJson, claveDeGitHub: process.env.GITHUB_TOKEN };
 
-/** Prueba las direcciones de la fuente por orden hasta que una funciona. */
-async function leerFuente(fuente) {
-  const direcciones = [fuente.url].flat();
-  let ultimoError;
-  for (const url of direcciones) {
-    try {
-      return await LECTORES[fuente.lector]({ ...fuente, url }, herramientas);
-    } catch (error) {
-      ultimoError = error;
-    }
-  }
-  throw ultimoError;
-}
+const leerFuente = (fuente) => LECTORES[fuente.lector](fuente, herramientas);
 
 /** Hace una lectura y anota si ha ido bien, cuánto ha tardado y cuántos datos trae. */
 async function anotar({ id, nombre, tipo, tema, web }, leer) {
@@ -44,7 +32,7 @@ async function anotar({ id, nombre, tipo, tema, web }, leer) {
   } catch (error) {
     ficha.ok = false;
     // Un fallo nuestro al interpretar la respuesta también llega aquí: se dice sin tecnicismos.
-    ficha.error = ['ErrorDeFuente', 'NoEsUnCanal'].includes(error.name) ? error.message : 'Formato inesperado';
+    ficha.error = error instanceof ErrorDeFuente ? error.message : 'Formato inesperado';
     if (process.env.DETALLES) console.error(id, error);
   }
   ficha.ms = Date.now() - inicio;

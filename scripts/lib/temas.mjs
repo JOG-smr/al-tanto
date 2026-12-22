@@ -222,7 +222,7 @@ const VIOLENCIA = buscador(`machist*, masclist*, violencia de genero, violencia 
   pornografia infantil, explotacion sexual, red de prostitucion, proxenet*, acoso sexual, grooming, sumision quimica,
   maltratador*, malos tratos, expareja*, ex pareja*, exparella, exmarido*, ex marido*, exmujer*, ex mujer*,
   exnovi*, ex novi*, orden de alejamiento, solo si es si, telefono 016, el 016, tocamientos, trata de mujeres,
-  mujer asesinada, mujeres asesinadas, sexual abuse, sexual assault, rape*, domestic violence, femicide*, child abuse`);
+  mujer asesinada, mujeres asesinadas, beso no consentido, jenni hermoso, sexual abuse, sexual assault, rape*, domestic violence, femicide*, child abuse`);
 const VIOLACION = /\bviolacion(es)?\b(?!.*\b(derecho\w*|espacio|tregua|alto el fuego|acuerdo\w*|tratado\w*|soberania|ley(es)?|norma\w*|privacidad|datos|patente\w*|contrato\w*|secreto\w*|constitucion\w*|sancion\w*|embargo|limite\w*)\b)/;
 const VIOLAR_A = /\bviol(a|ar|o|an|aron|aba|ado por violar) a (una?|su|sus|la|las|dos|tres|varias|menores|ninas|mujeres|jovenes)\b/;
 const MALTRATO = /\bmaltrat\w*\b(?!.*\b(animal\w*|perr\w+|gat\w+|caball\w+)\b)/;
@@ -291,7 +291,7 @@ const CRIPTO_PRECIO = /\b(precio|sube|suben|baja|bajan|cae|caen|cotiza\w*|alcanz
 
 /**
  * Motivo por el que un titular no debe salir ('violencia', 'deportes'…), o null si puede.
- * La violencia machista, sexual o contra menores no sale nunca: lo pidió la persona para quien es la app.
+ * La violencia machista, sexual o contra menores no sale nunca: es una norma de la app.
  */
 export function debeDescartarse({ titulo, categorias = [], enlace = '', tema = null }) {
   const texto = simplificar(titulo);

@@ -4,13 +4,14 @@ import { enMayusculaInicial, limpiarTexto, recortar } from '../texto.mjs';
 
 const API = 'https://www.boe.es/datosabiertos/api/boe/sumario/';
 const LARGO_MAXIMO = 160;
+const ESPERA = 25_000; // Algunas veces tarda en contestar.
 
 export async function leerBoe(_fuente, { ahora, descargarJson }) {
   const hoy = diaEnMadrid(ahora);
   const dias = [hoy, sumarDias(hoy, -1)];
   const sumarios = await Promise.all(dias.map((dia) => (
     // Los domingos y de madrugada no hay BOE del día: responde 404 y no es un fallo.
-    descargarJson(`${API}${dia.replaceAll('-', '')}`, { siNoExiste: null })
+    descargarJson(`${API}${dia.replaceAll('-', '')}`, { siNoExiste: null, espera: ESPERA })
   )));
   return sumarios.flatMap((sumario, indice) => (sumario ? disposiciones(sumario, dias[indice]) : []));
 }
