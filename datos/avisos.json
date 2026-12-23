@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-23-2040",
+      "fecha": "2026-12-23T20:40:00+01:00",
+      "hasta": "2026-12-24T23:59:00+01:00",
+      "titulo": "Endesa reconoce un robo de datos de clientes",
+      "texto": "Han quedado expuestos nombres, teléfonos, correos y números de DNI de algunos clientes. Endesa detectó el ataque el 9 de diciembre y no ha dicho cuántas personas son. Los datos bancarios no estarían afectados, según The Circuitry.",
+      "que_hacer": "Desconfía de llamadas, correos o SMS que usen tus datos para pedirte más información, un pago o un cambio de contrato. Dudas: 017.",
+      "fiabilidad": "alta",
+      "fuente": "Diario Área y The Circuitry",
+      "enlace": "https://www.diarioarea.com/nacional/endesa-reconoce-ciberataque-expuesto-datos-personales-clientes/"
+    },
+    {
       "id": "2026-12-23-1640",
       "fecha": "2026-12-23T16:40:00+01:00",
       "hasta": "2026-12-24T23:59:00+01:00",
