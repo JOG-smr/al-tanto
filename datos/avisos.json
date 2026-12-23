@@ -1,6 +1,28 @@
 {
   "avisos": [
     {
+      "id": "2026-12-23-1240",
+      "fecha": "2026-12-23T12:40:00+01:00",
+      "hasta": "2026-12-24T23:59:00+01:00",
+      "titulo": "Aceite retirado por semillas tóxicas, también en la Comunitat Valenciana",
+      "texto": "Es el aceite de oliva CAP D'URDET con guindilla, laurel y pimienta, en botella de cristal de 250 ml. Lotes: Q0721A, Q0723A, Q0807A, Q0901A, Q0921A, Q0929A, Q1008A, Q1021A, Q1116A y Q1123A. También se ha vendido en Cataluña, Baleares, Canarias, Cantabria y Galicia.",
+      "que_hacer": "No lo tomes. Si crees que has comido alguna semilla, pide atención médica urgente, aunque no tengas síntomas.",
+      "fiabilidad": "alta",
+      "fuente": "La Región, que cita a la AESAN",
+      "enlace": "https://www.laregion.es/salud/retiran-aceite-alerta-alimentaria-galicia_1_20261223-4541831.html"
+    },
+    {
+      "id": "2026-12-23-1239",
+      "fecha": "2026-12-23T12:39:00+01:00",
+      "hasta": "2026-12-24T23:59:00+01:00",
+      "titulo": "Mapfre sufre un robo de datos de clientes",
+      "texto": "Mapfre ha avisado a las autoridades. Según el portal brechas.es, los datos son nombre, DNI y detalles de las pólizas. No se sabe cuántas personas son.",
+      "que_hacer": "Si te llaman con datos reales de tu seguro para pedirte un pago o cambiar la cuenta, cuelga y llama tú a Mapfre. Dudas: 017.",
+      "fiabilidad": "alta",
+      "fuente": "Computerworld y brechas.es",
+      "enlace": "https://www.computerworld.es/article/4264885/mapfre-y-cajamar-engrosan-la-nomina-de-empresas-victimas-de-ciberataques.html"
+    },
+    {
       "id": "2026-12-22-1345",
       "fecha": "2026-12-22T18:40:00+01:00",
       "hasta": "2026-12-23T23:59:00+01:00",
