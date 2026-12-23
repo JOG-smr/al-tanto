@@ -108,7 +108,8 @@
       "enlace": "https://www.esios.ree.es/es/pvpc",
       "nota": "Tarifa regulada (PVPC).",
       "puntos": [
-        ["2026-12-22", 0.2021]
+        ["2026-12-22", 0.2021],
+        ["2026-12-23", 0.2146]
       ]
     },
     {
