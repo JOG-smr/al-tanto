@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-23-1640",
+      "fecha": "2026-12-23T16:40:00+01:00",
+      "hasta": "2026-12-24T23:59:00+01:00",
+      "titulo": "La alerta por semillas tóxicas en la pimienta sube a 79 productos",
+      "texto": "Se añaden pimientas rosa, multicolor y exótica de 21 marcas: Don Sabor, Fuensantica, DCDAB, Claramunt, Escudero, Ibifood, Kimon, La Flor de España, La Ribera, Mendiko, Saborea el Campo, Solymor, Agromart, Alesframa, Beola Etxea, La Romería, Moscari, Pasto y Bellota, Primer Prix, Santa Teresa y Bereziak.",
+      "que_hacer": "Compara el lote con la lista de la AESAN antes de usarlas. Si has tomado alguna, consulta a un médico aunque no tengas síntomas.",
+      "fiabilidad": "alta",
+      "fuente": "Catalunya Press e Infobae, que citan a la AESAN",
+      "enlace": "https://www.catalunyapress.es/articulo/sociedad/2026-12-23/6143997-alerta-semillas-toxicas-dispara-plena-navidad-afecta-79-productos"
+    },
+    {
       "id": "2026-12-23-1240",
       "fecha": "2026-12-23T12:40:00+01:00",
       "hasta": "2026-12-24T23:59:00+01:00",
