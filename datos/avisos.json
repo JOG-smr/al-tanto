@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-24-1100",
+      "fecha": "2026-12-24T11:00:00+01:00",
+      "hasta": "2026-12-25T23:00:00+01:00",
+      "titulo": "La DGT amplía los plazos de multas y trámites",
+      "texto": "Por el ciberataque, se amplían desde el 22 de diciembre los plazos de multas, alegaciones, recursos y otros trámites de la DGT, hasta que los servicios vuelvan. No hay fecha.",
+      "que_hacer": "Guarda la multa y capturas de los intentos. Las noticias no aclaran si el descuento por pronto pago se mantiene: compruébalo en el 060.",
+      "fiabilidad": "alta",
+      "fuente": "Transporte al Día y BilbaoHiria",
+      "enlace": "https://www.transportealdia.es/la-dgt-amplia-los-plazos-para-recurrir-multas-y-realizar-tramites-tras-el-ciberataque/"
+    },
+    {
       "id": "2026-12-23-2040",
       "fecha": "2026-12-23T20:40:00+01:00",
       "hasta": "2026-12-24T23:59:00+01:00",
