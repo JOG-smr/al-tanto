@@ -86,7 +86,8 @@
       "enlace": "https://geoportalgasolineras.es/",
       "nota": "Media de las gasolineras de España.",
       "puntos": [
-        ["2026-12-22", 1.433]
+        ["2026-12-22", 1.433],
+        ["2026-12-24", 1.436]
       ]
     },
     {
@@ -98,7 +99,8 @@
       "enlace": "https://geoportalgasolineras.es/",
       "nota": "Media de las gasolineras de España.",
       "puntos": [
-        ["2026-12-22", 1.605]
+        ["2026-12-22", 1.605],
+        ["2026-12-24", 1.603]
       ]
     },
     {
