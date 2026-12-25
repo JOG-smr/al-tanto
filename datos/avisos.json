@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-25-1405",
+      "fecha": "2026-12-25T14:05:00+01:00",
+      "hasta": "2026-12-27T00:00:00+01:00",
+      "titulo": "IKEA: robo de datos en el proveedor de opiniones de productos",
+      "texto": "Alguien accedió a nombres, correos y datos de pedidos de clientes a quienes IKEA pidió una valoración de compras de 2024 o antes. La empresa lo ha confirmado.",
+      "que_hacer": "Desconfía de correos sobre pedidos, reembolsos, garantías o entregas y no abras sus enlaces ni adjuntos.",
+      "fiabilidad": "alta",
+      "fuente": "elDiario.es, con el comunicado de IKEA",
+      "enlace": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html"
+    },
+    {
       "id": "2026-12-24-1100",
       "fecha": "2026-12-24T11:00:00+01:00",
       "hasta": "2026-12-25T23:00:00+01:00",
