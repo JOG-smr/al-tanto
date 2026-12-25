@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-25-2040",
+      "fecha": "2026-12-25T20:40:00+01:00",
+      "hasta": "2026-12-27T23:59:00+01:00",
+      "titulo": "Aviso naranja por viento en el interior norte de Castellón el domingo 27",
+      "texto": "AEMET prevé rachas de 100 km/h, con más de 120 en zonas expuestas, el domingo 27 de 6:00 a 18:00. Después queda en amarillo hasta medianoche.",
+      "que_hacer": "Asegura objetos de balcones y terrazas, evita zonas con árboles y ten cuidado en carretera.",
+      "fiabilidad": "oficial",
+      "fuente": "AEMET",
+      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261225175413_AFAZ771201VIRM2717.xml"
+    },
+    {
       "id": "2026-12-25-1405",
       "fecha": "2026-12-25T14:05:00+01:00",
       "hasta": "2026-12-27T00:00:00+01:00",
