@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-28-1035",
+      "fecha": "2026-12-28T10:35:58+01:00",
+      "hasta": "2026-12-29T22:35:58+01:00",
+      "titulo": "Estados Unidos ataca objetivos militares en Cuba",
+      "texto": "Trump anuncia un ataque contra una instalación militar y un astillero en La Habana y amenaza con uno mucho mayor si Cuba responde. No hay cifras de víctimas. Rusia e Irán lo condenan.",
+      "que_hacer": "Si tienes viaje o familia en Cuba, contacta con ellos, consulta a la aerolínea y sigue las recomendaciones de Exteriores.",
+      "fiabilidad": "alta",
+      "fuente": "El Español; también BBC",
+      "enlace": "https://www.elespanol.com/mundo/20261228/trump-afirma-ejercito-estadounidense-lanzado-ataque-precision-cuba/1003744508433_0.html"
+    },
+    {
       "id": "2026-12-25-2040",
       "fecha": "2026-12-25T20:40:00+01:00",
       "hasta": "2026-12-27T23:59:00+01:00",
