@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2026-12-31-2310",
+      "fecha": "2026-12-31T23:10:00+01:00",
+      "hasta": "2027-01-02T11:00:00+01:00",
+      "titulo": "Actualiza Claude Desktop: hizo comprobaciones ocultas en algunos equipos",
+      "texto": "Entre el 15 y el 27/12 una prueba antifraude revisó el equipo en menos del 10 % de las cuentas; Anthropic lo reconoce y dice que borra los datos. Después se halló un segundo módulo, ya retirado, y sigue un rastreador de Sift.",
+      "que_hacer": "Actualiza a la versión 20.10192.1 o posterior y compruébalo en Acerca de.",
+      "fiabilidad": "alta",
+      "fuente": "AppleInsider; también Notebookcheck",
+      "enlace": "https://appleinsider.com/articles/26/12/31/first-claude-desktop-data-stealer-deletion-opened-the-door-for-a-second"
+    },
+    {
       "id": "2026-12-28-1035",
       "fecha": "2026-12-28T10:35:58+01:00",
       "hasta": "2026-12-29T22:35:58+01:00",
