@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-12-28",
+ "generado": "2026-12-31T23:40:00+01:00",
+ "completo": true,
+ "resumen": "EE. UU. ataca Cuba, entra en vigor la norma de atención al cliente y Claude Desktop retira su escáner. Informe atrasado y reducido.",
+ "noticias": [
+  {
+   "id": "claude-desktop-retira-una-comprobacion-oculta-del-equipo",
+   "tema": "informatica",
+   "titulo": "Claude Desktop retira una comprobación oculta del equipo",
+   "enlace": "https://appleinsider.com/articles/26/12/31/first-claude-desktop-data-stealer-deletion-opened-the-door-for-a-second",
+   "resumen": "La versión 20.3155.2 eliminó el escáner Umber Finch. Según Anthropic, se probó del 15 al 27 de diciembre en menos del 10 % de las cuentas y recogía identificadores cifrados del equipo, estado del cifrado de disco y uso de VPN o proxy. Después se halló un segundo módulo, retirado el 29.",
+   "importancia": "alta",
+   "para_ti": "Si usas Claude Desktop, actualiza a 20.10192.1 o posterior.",
+   "ya": "si",
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "AppleInsider",
+   "caduca": null
+  },
+  {
+   "id": "estados-unidos-bombardea-objetivos-militares-en-la-habana",
+   "tema": "geopolitica",
+   "titulo": "Estados Unidos bombardea objetivos militares en La Habana",
+   "enlace": "https://www.eldiario.es/internacional/cazas-f35-explosiones-vuelos-cancelados-desarrollo-ataque-eeuu-cuba-hora-hora_1_13764975.html",
+   "resumen": "De madrugada cayeron bombas sobre una base militar y un astillero. El presidente cubano habló de al menos un herido. Air Europa canceló vuelos Madrid-La Habana y la agencia europea recomendó no sobrevolar Cuba hasta el 4 de enero. España firmó una declaración europea de preocupación, sin condena.",
+   "importancia": "critica",
+   "para_ti": "Si tienes viaje o familia en Cuba, contacta y consulta a la aerolínea.",
+   "ya": null,
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "elDiario.es",
+   "caduca": null
+  },
+  {
+   "id": "las-empresas-deben-darte-atencion-humana-por-telefono",
+   "tema": "leyes",
+   "titulo": "Las empresas deben darte atención humana por teléfono",
+   "enlace": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026-1330-horas/",
+   "resumen": "Desde el 28 de diciembre la nueva ley de atención al cliente obliga a garantizar atención por personas y una espera media al teléfono de menos de 3 minutos.",
+   "importancia": "alta",
+   "para_ti": "Puedes exigir que te atienda una persona.",
+   "ya": "condiciones",
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "EFE, en Infobae",
+   "caduca": null
+  }
+ ]
+}

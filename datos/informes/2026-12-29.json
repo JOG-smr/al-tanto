@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-12-29",
+ "generado": "2026-12-31T23:40:00+01:00",
+ "completo": true,
+ "resumen": "El Rey propone a Feijóo para la investidura y roban código de Gemini 4. Informe atrasado y reducido.",
+ "noticias": [
+  {
+   "id": "roban-a-google-codigo-de-dos-modelos-de",
+   "tema": "ia",
+   "titulo": "Roban a Google código de dos modelos de Gemini 4",
+   "enlace": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "resumen": "Entre el 24 y el 25 de diciembre un atacante entró en un entorno de pruebas usando una credencial de un empleado y copió código de Gemini 4 Hydrogen y Carbon. Google dice que no hay datos de usuarios afectados.",
+   "importancia": "alta",
+   "para_ti": "No tienes que hacer nada.",
+   "ya": null,
+   "fiabilidad": "oficial",
+   "tipo_fuente": "periodico",
+   "fuente": "BleepingComputer, sobre la comunicación de Alphabet al regulador",
+   "caduca": null
+  },
+  {
+   "id": "el-rey-propone-a-feijoo-como-candidato-a",
+   "tema": "leyes",
+   "titulo": "El Rey propone a Feijóo como candidato a la investidura",
+   "enlace": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-candidato-a-la-investidura-como-presidente-del-gobierno/",
+   "resumen": "Tras la ronda de consultas, Felipe VI propuso al líder del PP, y lo comunicó a la presidenta del Congreso.",
+   "importancia": "alta",
+   "para_ti": "De ese Gobierno dependerán nuevas leyes e impuestos.",
+   "ya": null,
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "EFE, en Infobae",
+   "caduca": null
+  },
+  {
+   "id": "detenido-por-un-apunalamiento-mortal-en-carabanchel",
+   "tema": "sucesos",
+   "titulo": "Detenido por un apuñalamiento mortal en Carabanchel",
+   "enlace": "https://www.infobae.com/espana/agencias/2026/12/29/detenido-el-autor-del-apunalamiento-mortal-de-un-hombre-hace-cuatro-dias-en-madrid/",
+   "resumen": "La Policía anunció el arresto de un hombre de 33 años por la muerte de otro de 32, apuñalado el 26 de diciembre durante una pelea en Madrid.",
+   "importancia": "informativa",
+   "para_ti": "No hay nada que hacer.",
+   "ya": null,
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "EFE, en Infobae",
+   "caduca": null
+  }
+ ]
+}

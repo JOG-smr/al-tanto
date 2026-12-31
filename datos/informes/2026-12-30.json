@@ -1,0 +1,78 @@
+{
+ "fecha": "2026-12-30",
+ "generado": "2026-12-31T23:40:00+01:00",
+ "completo": true,
+ "resumen": "Detenido el presunto hacker de la DGT, nueva tregua entre Rusia y Ucrania y demanda contra Anthropic. Informe atrasado y reducido.",
+ "noticias": [
+  {
+   "id": "epic-regala-varios-juegos-con-distintos-plazos",
+   "tema": "ofertas",
+   "titulo": "Epic regala varios juegos con distintos plazos",
+   "enlace": "https://www.hardwarepremium.com/noticias/101368/epic-games-store-7-juegos-gratis-fin-2026/",
+   "resumen": "Siguen gratis Together After Dark (hasta el 2 de enero a las 04:03), Courier of the Dead (hasta el 4 a las 00:00), Wondering Heart y Pinlody Midnight Gold (hasta el 9) y Two Skateboards (hasta el 11).",
+   "importancia": "media",
+   "para_ti": "Reclámalos antes de cada plazo y se quedan en tu cuenta.",
+   "ya": "si",
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "HardwarePremium",
+   "caduca": "2027-01-02T04:03:00+01:00"
+  },
+  {
+   "id": "detenido-en-barcelona-el-presunto-atacante-de-la",
+   "tema": "informatica",
+   "titulo": "Detenido en Barcelona el presunto atacante de la DGT",
+   "enlace": "https://www.infobae.com/espana/2026/12/30/el-hacker-chino-detenido-en-barcelona-por-colapsar-la-dgt-uso-una-ia-para-lanzar-miles-de-ataques-e-investigan-si-esta-implicado-en-otros-casos-recientes/",
+   "resumen": "La Guardia Civil arrestó el 29 a un ciudadano chino. Creen que usó una IA ofensiva para lanzar miles de acciones contra la DGT. Investigan si participó en otros ataques.",
+   "importancia": "alta",
+   "para_ti": "Desconfía de mensajes sobre multas o trámites de la DGT.",
+   "ya": null,
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "Infobae",
+   "caduca": null
+  },
+  {
+   "id": "odeon-multicines-sufre-un-robo-de-datos-de",
+   "tema": "informatica",
+   "titulo": "Odeon Multicines sufre un robo de datos de clientes",
+   "enlace": "https://www.beloud.com/news/155000747",
+   "resumen": "El acceso al sistema de venta de entradas fue el 19 y 20 de diciembre. Probablemente copiaron correos, teléfonos, códigos postales y compras de clientes de nueve cines. La empresa lo notificó a Protección de Datos.",
+   "importancia": "media",
+   "para_ti": "Si compraste entradas allí, desconfía de correos y mensajes que las mencionen.",
+   "ya": null,
+   "fiabilidad": "media",
+   "tipo_fuente": "periodico",
+   "fuente": "Beloud",
+   "caduca": null
+  },
+  {
+   "id": "demanda-colectiva-contra-anthropic-por-el-escaner-de",
+   "tema": "informatica",
+   "titulo": "Demanda colectiva contra Anthropic por el escáner de Claude",
+   "enlace": "https://officechai.com/ai/anthropic-hit-with-class-action-lawsuit-over-umber-finch-device-checks-in-claude-desktop/",
+   "resumen": "Se presentó el 30 en un tribunal federal de California y alega intrusión en la privacidad y ocultación. Son acusaciones, no hechos probados en juicio.",
+   "importancia": "media",
+   "para_ti": "No tienes que hacer nada; la demanda se centra en EE. UU. (deducción mía).",
+   "ya": null,
+   "fiabilidad": "media",
+   "tipo_fuente": "periodico",
+   "fuente": "OfficeChai",
+   "caduca": null
+  },
+  {
+   "id": "nueva-tregua-de-48-horas-entre-rusia-y",
+   "tema": "geopolitica",
+   "titulo": "Nueva tregua de 48 horas entre Rusia y Ucrania",
+   "enlace": "https://www.infobae.com/america/mundo/2026/12/30/entro-en-vigor-una-nueva-tregua-de-48-horas-entre-rusia-y-ucrania-por-las-celebraciones-de-ano-nuevo/",
+   "resumen": "Empezó en la noche del 30 al 31 y dura hasta el 2 de enero. Antes hubo ataques con más de 20 muertos: en Lgov (Rusia), al menos 18; en Zaporiyia, 5. Se canjearon 350 prisioneros por bando.",
+   "importancia": "media",
+   "para_ti": "Sin efecto directo.",
+   "ya": null,
+   "fiabilidad": "alta",
+   "tipo_fuente": "periodico",
+   "fuente": "Infobae",
+   "caduca": null
+  }
+ ]
+}
