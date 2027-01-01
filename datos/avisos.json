@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2027-01-01-1440",
+      "fecha": "2027-01-01T14:38:00+01:00",
+      "hasta": "2027-01-02T18:00:00+01:00",
+      "titulo": "Aviso naranja por viento el sábado 2 en la Comunitat Valenciana",
+      "texto": "Rachas de hasta 100 km/h en el interior norte de Castellón (12-18 h) y 90 km/h en zonas de Valencia (6-18 h) y Alicante (4-16 h).",
+      "que_hacer": "Asegura objetos de balcones y terrazas, evita zonas con árboles y ten cuidado en carretera.",
+      "fiabilidad": "oficial",
+      "fuente": "AEMET, en Actualidad Valencia",
+      "enlace": "https://actualidadvalencia.com/aviso-naranja-viento-valencia-castellon-alicante/"
+    },
+    {
       "id": "2026-12-31-2310",
       "fecha": "2026-12-31T23:10:00+01:00",
       "hasta": "2027-01-02T11:00:00+01:00",
