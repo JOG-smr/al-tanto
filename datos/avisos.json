@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2027-01-02-iphone",
+      "fecha": "2027-01-02T10:35:51+01:00",
+      "hasta": "2027-01-03T22:35:51+01:00",
+      "titulo": "Actualiza el iPhone: fallo de Safari que ya se intenta explotar",
+      "texto": "Afecta a iOS 27.0 a 27.2.1. Los investigadores vieron pruebas del ataque en webs reales; no han confirmado robo de datos.",
+      "que_hacer": "Actualiza a iOS 27.3.1; en iPad antiguos, al menos a iPadOS 26.7.4.",
+      "fiabilidad": "alta",
+      "fuente": "El Planeta, con datos de iVerify",
+      "enlace": "https://elplaneta.com/2027/01/01/tecnologia/iphone-d0wnp0ur-ataque-safari-ios-27-actualizar-ios-27-3-1/"
+    },
+    {
       "id": "2027-01-02-0840",
       "fecha": "2027-01-02T08:40:00+01:00",
       "hasta": "2027-01-03T20:40:00+01:00",
