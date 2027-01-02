@@ -1,6 +1,17 @@
 {
   "avisos": [
     {
+      "id": "2027-01-02-0840",
+      "fecha": "2027-01-02T08:40:00+01:00",
+      "hasta": "2027-01-03T20:40:00+01:00",
+      "titulo": "EE. UU. e Israel atacan Irán, que responde con misiles",
+      "texto": "Bombardeos de madrugada sobre varios objetivos en Irán; al menos diez muertos según la Media Luna Roja. Irán lanzó misiles contra Israel y sonaron alarmas en países del Golfo.",
+      "que_hacer": "Si vuelas por Oriente Medio o el Golfo, consulta a la aerolínea y las recomendaciones de Exteriores.",
+      "fiabilidad": "alta",
+      "fuente": "Público; también RTVE y BBC",
+      "enlace": "https://www.publico.es/internacional/eeuu-e-israel-atacan-nuevo-iran-responde-represalias-oriente-medio.html"
+    },
+    {
       "id": "2027-01-01-1440",
       "fecha": "2027-01-01T14:38:00+01:00",
       "hasta": "2027-01-02T18:00:00+01:00",
